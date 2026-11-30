@@ -1,0 +1,1025 @@
+FlowID,Mode,Workload,Asymmetric,JCT_ms,MeanRTT_us,P99_RTT_us,Peak_OOO_Packets,OOO_Occupancy_Pct,Scenario,Protocol
+0,rocev2,allreduce,0,5000.0,42.1784,46.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+1,rocev2,allreduce,0,5000.0,42.0385,46.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+2,rocev2,allreduce,0,5000.0,42.0253,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+3,rocev2,allreduce,0,5000.0,41.9958,45.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+4,rocev2,allreduce,0,5000.0,41.8205,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+5,rocev2,allreduce,0,5000.0,42.3836,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+6,rocev2,allreduce,0,5000.0,41.6872,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+7,rocev2,allreduce,0,5000.0,46.3824,88.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+8,rocev2,allreduce,0,5000.0,42.3473,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+9,rocev2,allreduce,0,5000.0,41.9414,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+10,rocev2,allreduce,0,5000.0,42.0468,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+11,rocev2,allreduce,0,5000.0,42.0042,46.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+12,rocev2,allreduce,0,5000.0,41.9617,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+13,rocev2,allreduce,0,5000.0,42.4831,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+14,rocev2,allreduce,0,5000.0,41.5868,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+15,rocev2,allreduce,0,5000.0,45.9504,84.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+16,rocev2,allreduce,0,5000.0,42.2034,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+17,rocev2,allreduce,0,5000.0,42.0805,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+18,rocev2,allreduce,0,5000.0,42.0678,47.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+19,rocev2,allreduce,0,5000.0,42.0633,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+20,rocev2,allreduce,0,5000.0,41.6356,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+21,rocev2,allreduce,0,5000.0,42.2754,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+22,rocev2,allreduce,0,5000.0,41.7386,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+23,rocev2,allreduce,0,5000.0,46.3875,88.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+24,rocev2,allreduce,0,5000.0,42.3629,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+25,rocev2,allreduce,0,5000.0,42.0127,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+26,rocev2,allreduce,0,5000.0,41.8809,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+27,rocev2,allreduce,0,5000.0,41.9402,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+28,rocev2,allreduce,0,5000.0,42.0343,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+29,rocev2,allreduce,0,5000.0,42.1795,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+30,rocev2,allreduce,0,5000.0,41.7042,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+31,rocev2,allreduce,0,5000.0,46.0167,75.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+32,rocev2,allreduce,0,5000.0,42.2448,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+33,rocev2,allreduce,0,5000.0,42.0043,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+34,rocev2,allreduce,0,5000.0,42.0468,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+35,rocev2,allreduce,0,5000.0,42.0508,47.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+36,rocev2,allreduce,0,5000.0,41.5259,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+37,rocev2,allreduce,0,5000.0,42.3707,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+38,rocev2,allreduce,0,5000.0,41.7901,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+39,rocev2,allreduce,0,5000.0,46.5311,87.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+40,rocev2,allreduce,0,5000.0,42.3029,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+41,rocev2,allreduce,0,5000.0,41.8504,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+42,rocev2,allreduce,0,5000.0,42.0422,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+43,rocev2,allreduce,0,5000.0,42.0386,44.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+44,rocev2,allreduce,0,5000.0,41.9145,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+45,rocev2,allreduce,0,5000.0,42.4274,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+46,rocev2,allreduce,0,5000.0,41.8245,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+47,rocev2,allreduce,0,5000.0,46.3388,75.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+48,rocev2,allreduce,0,5000.0,42.2259,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+49,rocev2,allreduce,0,5000.0,42.0127,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+50,rocev2,allreduce,0,5000.0,41.9153,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+51,rocev2,allreduce,0,5000.0,42.073,45.0,253,98.8281,Symmetric Fabric,RoCEv2 (ECMP)
+52,rocev2,allreduce,0,5000.0,41.682,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+53,rocev2,allreduce,0,5000.0,42.0851,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+54,rocev2,allreduce,0,5000.0,41.7778,44.0,254,99.2188,Symmetric Fabric,RoCEv2 (ECMP)
+55,rocev2,allreduce,0,5000.0,46.321,87.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+56,rocev2,allreduce,0,5000.0,42.3891,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+57,rocev2,allreduce,0,5000.0,42.0,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+58,rocev2,allreduce,0,5000.0,41.9322,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+59,rocev2,allreduce,0,5000.0,41.9064,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+60,rocev2,allreduce,0,5000.0,41.7265,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+61,rocev2,allreduce,0,5000.0,42.4678,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+62,rocev2,allreduce,0,5000.0,41.7695,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+63,rocev2,allreduce,0,5000.0,46.3833,75.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+64,rocev2,allreduce,0,5000.0,42.3178,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+65,rocev2,allreduce,0,5000.0,42.1314,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+66,rocev2,allreduce,0,5000.0,41.9156,46.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+67,rocev2,allreduce,0,5000.0,42.0085,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+68,rocev2,allreduce,0,5000.0,42.0043,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+69,rocev2,allreduce,0,5000.0,42.2979,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+70,rocev2,allreduce,0,5000.0,41.5574,44.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+71,rocev2,allreduce,0,5000.0,45.8797,78.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+72,rocev2,allreduce,0,5000.0,42.4076,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+73,rocev2,allreduce,0,5000.0,42.0085,45.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+74,rocev2,allreduce,0,5000.0,42.0894,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+75,rocev2,allreduce,0,5000.0,41.9874,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+76,rocev2,allreduce,0,5000.0,41.817,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+77,rocev2,allreduce,0,5000.0,42.3602,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+78,rocev2,allreduce,0,5000.0,41.3745,44.0,254,99.2188,Symmetric Fabric,RoCEv2 (ECMP)
+79,rocev2,allreduce,0,5000.0,46.4477,87.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+80,rocev2,allreduce,0,5000.0,42.2656,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+81,rocev2,allreduce,0,5000.0,42.0339,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+82,rocev2,allreduce,0,5000.0,42.0928,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+83,rocev2,allreduce,0,5000.0,42.0759,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+84,rocev2,allreduce,0,5000.0,41.822,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+85,rocev2,allreduce,0,5000.0,42.3405,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+86,rocev2,allreduce,0,5000.0,41.6667,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+87,rocev2,allreduce,0,5000.0,46.25,76.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+88,rocev2,allreduce,0,5000.0,42.0628,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+89,rocev2,allreduce,0,5000.0,41.8771,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+90,rocev2,allreduce,0,5000.0,41.9103,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+91,rocev2,allreduce,0,5000.0,42.034,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+92,rocev2,allreduce,0,5000.0,41.867,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+93,rocev2,allreduce,0,5000.0,42.625,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+94,rocev2,allreduce,0,5000.0,41.5691,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+95,rocev2,allreduce,0,5000.0,46.6933,88.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+96,rocev2,allreduce,0,5000.0,42.2363,47.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+97,rocev2,allreduce,0,5000.0,42.0213,47.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+98,rocev2,allreduce,0,5000.0,41.9325,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+99,rocev2,allreduce,0,5000.0,41.9489,44.0,253,98.8281,Symmetric Fabric,RoCEv2 (ECMP)
+100,rocev2,allreduce,0,5000.0,42.0687,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+101,rocev2,allreduce,0,5000.0,42.2894,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+102,rocev2,allreduce,0,5000.0,41.4545,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+103,rocev2,allreduce,0,5000.0,46.2571,86.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+104,rocev2,allreduce,0,5000.0,42.3782,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+105,rocev2,allreduce,0,5000.0,42.0295,47.0,253,98.8281,Symmetric Fabric,RoCEv2 (ECMP)
+106,rocev2,allreduce,0,5000.0,41.983,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+107,rocev2,allreduce,0,5000.0,42.0844,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+108,rocev2,allreduce,0,5000.0,41.8889,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+109,rocev2,allreduce,0,5000.0,42.3718,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+110,rocev2,allreduce,0,5000.0,41.6888,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+111,rocev2,allreduce,0,5000.0,46.177,84.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+112,rocev2,allreduce,0,5000.0,42.3671,46.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+113,rocev2,allreduce,0,5000.0,42.1404,47.0,254,99.2188,Symmetric Fabric,RoCEv2 (ECMP)
+114,rocev2,allreduce,0,5000.0,42.0598,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+115,rocev2,allreduce,0,5000.0,42.1068,45.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+116,rocev2,allreduce,0,5000.0,41.7821,44.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+117,rocev2,allreduce,0,5000.0,42.4764,48.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+118,rocev2,allreduce,0,5000.0,41.5537,44.0,254,99.2188,Symmetric Fabric,RoCEv2 (ECMP)
+119,rocev2,allreduce,0,5000.0,46.2531,76.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+120,rocev2,allreduce,0,5000.0,42.1632,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+121,rocev2,allreduce,0,5000.0,41.9492,46.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+122,rocev2,allreduce,0,5000.0,42.1229,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+123,rocev2,allreduce,0,5000.0,42.0687,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+124,rocev2,allreduce,0,5000.0,41.8766,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+125,rocev2,allreduce,0,5000.0,42.5319,47.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+126,rocev2,allreduce,0,5000.0,41.6694,44.0,255,99.6094,Symmetric Fabric,RoCEv2 (ECMP)
+127,rocev2,allreduce,0,5000.0,45.8101,84.0,256,100.0,Symmetric Fabric,RoCEv2 (ECMP)
+0,uet,allreduce,0,5000.0,42.1784,46.0,256,100.0,Symmetric Fabric,Standard UET
+1,uet,allreduce,0,5000.0,42.0385,46.0,256,100.0,Symmetric Fabric,Standard UET
+2,uet,allreduce,0,5000.0,42.0253,47.0,256,100.0,Symmetric Fabric,Standard UET
+3,uet,allreduce,0,5000.0,41.9958,45.0,256,100.0,Symmetric Fabric,Standard UET
+4,uet,allreduce,0,5000.0,41.8205,48.0,256,100.0,Symmetric Fabric,Standard UET
+5,uet,allreduce,0,5000.0,42.3836,48.0,256,100.0,Symmetric Fabric,Standard UET
+6,uet,allreduce,0,5000.0,41.6872,44.0,256,100.0,Symmetric Fabric,Standard UET
+7,uet,allreduce,0,5000.0,46.3824,88.0,256,100.0,Symmetric Fabric,Standard UET
+8,uet,allreduce,0,5000.0,42.3473,47.0,256,100.0,Symmetric Fabric,Standard UET
+9,uet,allreduce,0,5000.0,41.9414,47.0,256,100.0,Symmetric Fabric,Standard UET
+10,uet,allreduce,0,5000.0,42.0468,47.0,256,100.0,Symmetric Fabric,Standard UET
+11,uet,allreduce,0,5000.0,42.0042,46.0,256,100.0,Symmetric Fabric,Standard UET
+12,uet,allreduce,0,5000.0,41.9617,47.0,256,100.0,Symmetric Fabric,Standard UET
+13,uet,allreduce,0,5000.0,42.4831,48.0,256,100.0,Symmetric Fabric,Standard UET
+14,uet,allreduce,0,5000.0,41.5868,44.0,256,100.0,Symmetric Fabric,Standard UET
+15,uet,allreduce,0,5000.0,45.9504,84.0,256,100.0,Symmetric Fabric,Standard UET
+16,uet,allreduce,0,5000.0,42.2034,47.0,256,100.0,Symmetric Fabric,Standard UET
+17,uet,allreduce,0,5000.0,42.0805,47.0,256,100.0,Symmetric Fabric,Standard UET
+18,uet,allreduce,0,5000.0,42.0678,47.0,255,99.6094,Symmetric Fabric,Standard UET
+19,uet,allreduce,0,5000.0,42.0633,47.0,256,100.0,Symmetric Fabric,Standard UET
+20,uet,allreduce,0,5000.0,41.6356,48.0,256,100.0,Symmetric Fabric,Standard UET
+21,uet,allreduce,0,5000.0,42.2754,47.0,256,100.0,Symmetric Fabric,Standard UET
+22,uet,allreduce,0,5000.0,41.7386,44.0,256,100.0,Symmetric Fabric,Standard UET
+23,uet,allreduce,0,5000.0,46.3875,88.0,256,100.0,Symmetric Fabric,Standard UET
+24,uet,allreduce,0,5000.0,42.3629,47.0,256,100.0,Symmetric Fabric,Standard UET
+25,uet,allreduce,0,5000.0,42.0127,47.0,256,100.0,Symmetric Fabric,Standard UET
+26,uet,allreduce,0,5000.0,41.8809,47.0,256,100.0,Symmetric Fabric,Standard UET
+27,uet,allreduce,0,5000.0,41.9402,47.0,256,100.0,Symmetric Fabric,Standard UET
+28,uet,allreduce,0,5000.0,42.0343,47.0,256,100.0,Symmetric Fabric,Standard UET
+29,uet,allreduce,0,5000.0,42.1795,48.0,256,100.0,Symmetric Fabric,Standard UET
+30,uet,allreduce,0,5000.0,41.7042,44.0,256,100.0,Symmetric Fabric,Standard UET
+31,uet,allreduce,0,5000.0,46.0167,75.0,256,100.0,Symmetric Fabric,Standard UET
+32,uet,allreduce,0,5000.0,42.2448,47.0,256,100.0,Symmetric Fabric,Standard UET
+33,uet,allreduce,0,5000.0,42.0043,47.0,256,100.0,Symmetric Fabric,Standard UET
+34,uet,allreduce,0,5000.0,42.0468,47.0,256,100.0,Symmetric Fabric,Standard UET
+35,uet,allreduce,0,5000.0,42.0508,47.0,255,99.6094,Symmetric Fabric,Standard UET
+36,uet,allreduce,0,5000.0,41.5259,44.0,256,100.0,Symmetric Fabric,Standard UET
+37,uet,allreduce,0,5000.0,42.3707,48.0,256,100.0,Symmetric Fabric,Standard UET
+38,uet,allreduce,0,5000.0,41.7901,44.0,256,100.0,Symmetric Fabric,Standard UET
+39,uet,allreduce,0,5000.0,46.5311,87.0,256,100.0,Symmetric Fabric,Standard UET
+40,uet,allreduce,0,5000.0,42.3029,47.0,256,100.0,Symmetric Fabric,Standard UET
+41,uet,allreduce,0,5000.0,41.8504,44.0,256,100.0,Symmetric Fabric,Standard UET
+42,uet,allreduce,0,5000.0,42.0422,47.0,256,100.0,Symmetric Fabric,Standard UET
+43,uet,allreduce,0,5000.0,42.0386,44.0,255,99.6094,Symmetric Fabric,Standard UET
+44,uet,allreduce,0,5000.0,41.9145,48.0,256,100.0,Symmetric Fabric,Standard UET
+45,uet,allreduce,0,5000.0,42.4274,48.0,256,100.0,Symmetric Fabric,Standard UET
+46,uet,allreduce,0,5000.0,41.8245,44.0,256,100.0,Symmetric Fabric,Standard UET
+47,uet,allreduce,0,5000.0,46.3388,75.0,256,100.0,Symmetric Fabric,Standard UET
+48,uet,allreduce,0,5000.0,42.2259,47.0,256,100.0,Symmetric Fabric,Standard UET
+49,uet,allreduce,0,5000.0,42.0127,44.0,256,100.0,Symmetric Fabric,Standard UET
+50,uet,allreduce,0,5000.0,41.9153,44.0,256,100.0,Symmetric Fabric,Standard UET
+51,uet,allreduce,0,5000.0,42.073,45.0,253,98.8281,Symmetric Fabric,Standard UET
+52,uet,allreduce,0,5000.0,41.682,48.0,256,100.0,Symmetric Fabric,Standard UET
+53,uet,allreduce,0,5000.0,42.0851,47.0,256,100.0,Symmetric Fabric,Standard UET
+54,uet,allreduce,0,5000.0,41.7778,44.0,254,99.2188,Symmetric Fabric,Standard UET
+55,uet,allreduce,0,5000.0,46.321,87.0,256,100.0,Symmetric Fabric,Standard UET
+56,uet,allreduce,0,5000.0,42.3891,47.0,256,100.0,Symmetric Fabric,Standard UET
+57,uet,allreduce,0,5000.0,42.0,47.0,256,100.0,Symmetric Fabric,Standard UET
+58,uet,allreduce,0,5000.0,41.9322,44.0,256,100.0,Symmetric Fabric,Standard UET
+59,uet,allreduce,0,5000.0,41.9064,44.0,256,100.0,Symmetric Fabric,Standard UET
+60,uet,allreduce,0,5000.0,41.7265,48.0,256,100.0,Symmetric Fabric,Standard UET
+61,uet,allreduce,0,5000.0,42.4678,47.0,256,100.0,Symmetric Fabric,Standard UET
+62,uet,allreduce,0,5000.0,41.7695,44.0,256,100.0,Symmetric Fabric,Standard UET
+63,uet,allreduce,0,5000.0,46.3833,75.0,256,100.0,Symmetric Fabric,Standard UET
+64,uet,allreduce,0,5000.0,42.3178,47.0,256,100.0,Symmetric Fabric,Standard UET
+65,uet,allreduce,0,5000.0,42.1314,47.0,256,100.0,Symmetric Fabric,Standard UET
+66,uet,allreduce,0,5000.0,41.9156,46.0,256,100.0,Symmetric Fabric,Standard UET
+67,uet,allreduce,0,5000.0,42.0085,44.0,256,100.0,Symmetric Fabric,Standard UET
+68,uet,allreduce,0,5000.0,42.0043,47.0,256,100.0,Symmetric Fabric,Standard UET
+69,uet,allreduce,0,5000.0,42.2979,48.0,256,100.0,Symmetric Fabric,Standard UET
+70,uet,allreduce,0,5000.0,41.5574,44.0,255,99.6094,Symmetric Fabric,Standard UET
+71,uet,allreduce,0,5000.0,45.8797,78.0,256,100.0,Symmetric Fabric,Standard UET
+72,uet,allreduce,0,5000.0,42.4076,47.0,256,100.0,Symmetric Fabric,Standard UET
+73,uet,allreduce,0,5000.0,42.0085,45.0,256,100.0,Symmetric Fabric,Standard UET
+74,uet,allreduce,0,5000.0,42.0894,47.0,256,100.0,Symmetric Fabric,Standard UET
+75,uet,allreduce,0,5000.0,41.9874,47.0,256,100.0,Symmetric Fabric,Standard UET
+76,uet,allreduce,0,5000.0,41.817,47.0,256,100.0,Symmetric Fabric,Standard UET
+77,uet,allreduce,0,5000.0,42.3602,47.0,256,100.0,Symmetric Fabric,Standard UET
+78,uet,allreduce,0,5000.0,41.3745,44.0,254,99.2188,Symmetric Fabric,Standard UET
+79,uet,allreduce,0,5000.0,46.4477,87.0,256,100.0,Symmetric Fabric,Standard UET
+80,uet,allreduce,0,5000.0,42.2656,47.0,256,100.0,Symmetric Fabric,Standard UET
+81,uet,allreduce,0,5000.0,42.0339,47.0,256,100.0,Symmetric Fabric,Standard UET
+82,uet,allreduce,0,5000.0,42.0928,47.0,256,100.0,Symmetric Fabric,Standard UET
+83,uet,allreduce,0,5000.0,42.0759,47.0,256,100.0,Symmetric Fabric,Standard UET
+84,uet,allreduce,0,5000.0,41.822,48.0,256,100.0,Symmetric Fabric,Standard UET
+85,uet,allreduce,0,5000.0,42.3405,48.0,256,100.0,Symmetric Fabric,Standard UET
+86,uet,allreduce,0,5000.0,41.6667,44.0,256,100.0,Symmetric Fabric,Standard UET
+87,uet,allreduce,0,5000.0,46.25,76.0,256,100.0,Symmetric Fabric,Standard UET
+88,uet,allreduce,0,5000.0,42.0628,47.0,256,100.0,Symmetric Fabric,Standard UET
+89,uet,allreduce,0,5000.0,41.8771,47.0,256,100.0,Symmetric Fabric,Standard UET
+90,uet,allreduce,0,5000.0,41.9103,47.0,256,100.0,Symmetric Fabric,Standard UET
+91,uet,allreduce,0,5000.0,42.034,47.0,256,100.0,Symmetric Fabric,Standard UET
+92,uet,allreduce,0,5000.0,41.867,44.0,256,100.0,Symmetric Fabric,Standard UET
+93,uet,allreduce,0,5000.0,42.625,48.0,256,100.0,Symmetric Fabric,Standard UET
+94,uet,allreduce,0,5000.0,41.5691,44.0,256,100.0,Symmetric Fabric,Standard UET
+95,uet,allreduce,0,5000.0,46.6933,88.0,256,100.0,Symmetric Fabric,Standard UET
+96,uet,allreduce,0,5000.0,42.2363,47.0,255,99.6094,Symmetric Fabric,Standard UET
+97,uet,allreduce,0,5000.0,42.0213,47.0,255,99.6094,Symmetric Fabric,Standard UET
+98,uet,allreduce,0,5000.0,41.9325,47.0,256,100.0,Symmetric Fabric,Standard UET
+99,uet,allreduce,0,5000.0,41.9489,44.0,253,98.8281,Symmetric Fabric,Standard UET
+100,uet,allreduce,0,5000.0,42.0687,44.0,256,100.0,Symmetric Fabric,Standard UET
+101,uet,allreduce,0,5000.0,42.2894,48.0,256,100.0,Symmetric Fabric,Standard UET
+102,uet,allreduce,0,5000.0,41.4545,44.0,256,100.0,Symmetric Fabric,Standard UET
+103,uet,allreduce,0,5000.0,46.2571,86.0,256,100.0,Symmetric Fabric,Standard UET
+104,uet,allreduce,0,5000.0,42.3782,47.0,256,100.0,Symmetric Fabric,Standard UET
+105,uet,allreduce,0,5000.0,42.0295,47.0,253,98.8281,Symmetric Fabric,Standard UET
+106,uet,allreduce,0,5000.0,41.983,47.0,256,100.0,Symmetric Fabric,Standard UET
+107,uet,allreduce,0,5000.0,42.0844,47.0,256,100.0,Symmetric Fabric,Standard UET
+108,uet,allreduce,0,5000.0,41.8889,47.0,256,100.0,Symmetric Fabric,Standard UET
+109,uet,allreduce,0,5000.0,42.3718,48.0,256,100.0,Symmetric Fabric,Standard UET
+110,uet,allreduce,0,5000.0,41.6888,44.0,256,100.0,Symmetric Fabric,Standard UET
+111,uet,allreduce,0,5000.0,46.177,84.0,256,100.0,Symmetric Fabric,Standard UET
+112,uet,allreduce,0,5000.0,42.3671,46.0,256,100.0,Symmetric Fabric,Standard UET
+113,uet,allreduce,0,5000.0,42.1404,47.0,254,99.2188,Symmetric Fabric,Standard UET
+114,uet,allreduce,0,5000.0,42.0598,47.0,256,100.0,Symmetric Fabric,Standard UET
+115,uet,allreduce,0,5000.0,42.1068,45.0,255,99.6094,Symmetric Fabric,Standard UET
+116,uet,allreduce,0,5000.0,41.7821,44.0,256,100.0,Symmetric Fabric,Standard UET
+117,uet,allreduce,0,5000.0,42.4764,48.0,256,100.0,Symmetric Fabric,Standard UET
+118,uet,allreduce,0,5000.0,41.5537,44.0,254,99.2188,Symmetric Fabric,Standard UET
+119,uet,allreduce,0,5000.0,46.2531,76.0,256,100.0,Symmetric Fabric,Standard UET
+120,uet,allreduce,0,5000.0,42.1632,47.0,256,100.0,Symmetric Fabric,Standard UET
+121,uet,allreduce,0,5000.0,41.9492,46.0,256,100.0,Symmetric Fabric,Standard UET
+122,uet,allreduce,0,5000.0,42.1229,47.0,256,100.0,Symmetric Fabric,Standard UET
+123,uet,allreduce,0,5000.0,42.0687,47.0,256,100.0,Symmetric Fabric,Standard UET
+124,uet,allreduce,0,5000.0,41.8766,47.0,256,100.0,Symmetric Fabric,Standard UET
+125,uet,allreduce,0,5000.0,42.5319,47.0,256,100.0,Symmetric Fabric,Standard UET
+126,uet,allreduce,0,5000.0,41.6694,44.0,255,99.6094,Symmetric Fabric,Standard UET
+127,uet,allreduce,0,5000.0,45.8101,84.0,256,100.0,Symmetric Fabric,Standard UET
+0,reps,allreduce,0,5000.0,42.1784,46.0,256,100.0,Symmetric Fabric,REPS
+1,reps,allreduce,0,5000.0,42.0385,46.0,256,100.0,Symmetric Fabric,REPS
+2,reps,allreduce,0,5000.0,42.0253,47.0,256,100.0,Symmetric Fabric,REPS
+3,reps,allreduce,0,5000.0,41.9958,45.0,256,100.0,Symmetric Fabric,REPS
+4,reps,allreduce,0,5000.0,41.8205,48.0,256,100.0,Symmetric Fabric,REPS
+5,reps,allreduce,0,5000.0,42.3836,48.0,256,100.0,Symmetric Fabric,REPS
+6,reps,allreduce,0,5000.0,41.6872,44.0,256,100.0,Symmetric Fabric,REPS
+7,reps,allreduce,0,5000.0,46.3824,88.0,256,100.0,Symmetric Fabric,REPS
+8,reps,allreduce,0,5000.0,42.3473,47.0,256,100.0,Symmetric Fabric,REPS
+9,reps,allreduce,0,5000.0,41.9414,47.0,256,100.0,Symmetric Fabric,REPS
+10,reps,allreduce,0,5000.0,42.0468,47.0,256,100.0,Symmetric Fabric,REPS
+11,reps,allreduce,0,5000.0,42.0042,46.0,256,100.0,Symmetric Fabric,REPS
+12,reps,allreduce,0,5000.0,41.9617,47.0,256,100.0,Symmetric Fabric,REPS
+13,reps,allreduce,0,5000.0,42.4831,48.0,256,100.0,Symmetric Fabric,REPS
+14,reps,allreduce,0,5000.0,41.5868,44.0,256,100.0,Symmetric Fabric,REPS
+15,reps,allreduce,0,5000.0,45.9504,84.0,256,100.0,Symmetric Fabric,REPS
+16,reps,allreduce,0,5000.0,42.2034,47.0,256,100.0,Symmetric Fabric,REPS
+17,reps,allreduce,0,5000.0,42.0805,47.0,256,100.0,Symmetric Fabric,REPS
+18,reps,allreduce,0,5000.0,42.0678,47.0,255,99.6094,Symmetric Fabric,REPS
+19,reps,allreduce,0,5000.0,42.0633,47.0,256,100.0,Symmetric Fabric,REPS
+20,reps,allreduce,0,5000.0,41.6356,48.0,256,100.0,Symmetric Fabric,REPS
+21,reps,allreduce,0,5000.0,42.2754,47.0,256,100.0,Symmetric Fabric,REPS
+22,reps,allreduce,0,5000.0,41.7386,44.0,256,100.0,Symmetric Fabric,REPS
+23,reps,allreduce,0,5000.0,46.3875,88.0,256,100.0,Symmetric Fabric,REPS
+24,reps,allreduce,0,5000.0,42.3629,47.0,256,100.0,Symmetric Fabric,REPS
+25,reps,allreduce,0,5000.0,42.0127,47.0,256,100.0,Symmetric Fabric,REPS
+26,reps,allreduce,0,5000.0,41.8809,47.0,256,100.0,Symmetric Fabric,REPS
+27,reps,allreduce,0,5000.0,41.9402,47.0,256,100.0,Symmetric Fabric,REPS
+28,reps,allreduce,0,5000.0,42.0343,47.0,256,100.0,Symmetric Fabric,REPS
+29,reps,allreduce,0,5000.0,42.1795,48.0,256,100.0,Symmetric Fabric,REPS
+30,reps,allreduce,0,5000.0,41.7042,44.0,256,100.0,Symmetric Fabric,REPS
+31,reps,allreduce,0,5000.0,46.0167,75.0,256,100.0,Symmetric Fabric,REPS
+32,reps,allreduce,0,5000.0,42.2448,47.0,256,100.0,Symmetric Fabric,REPS
+33,reps,allreduce,0,5000.0,42.0043,47.0,256,100.0,Symmetric Fabric,REPS
+34,reps,allreduce,0,5000.0,42.0468,47.0,256,100.0,Symmetric Fabric,REPS
+35,reps,allreduce,0,5000.0,42.0508,47.0,255,99.6094,Symmetric Fabric,REPS
+36,reps,allreduce,0,5000.0,41.5259,44.0,256,100.0,Symmetric Fabric,REPS
+37,reps,allreduce,0,5000.0,42.3707,48.0,256,100.0,Symmetric Fabric,REPS
+38,reps,allreduce,0,5000.0,41.7901,44.0,256,100.0,Symmetric Fabric,REPS
+39,reps,allreduce,0,5000.0,46.5311,87.0,256,100.0,Symmetric Fabric,REPS
+40,reps,allreduce,0,5000.0,42.3029,47.0,256,100.0,Symmetric Fabric,REPS
+41,reps,allreduce,0,5000.0,41.8504,44.0,256,100.0,Symmetric Fabric,REPS
+42,reps,allreduce,0,5000.0,42.0422,47.0,256,100.0,Symmetric Fabric,REPS
+43,reps,allreduce,0,5000.0,42.0386,44.0,255,99.6094,Symmetric Fabric,REPS
+44,reps,allreduce,0,5000.0,41.9145,48.0,256,100.0,Symmetric Fabric,REPS
+45,reps,allreduce,0,5000.0,42.4274,48.0,256,100.0,Symmetric Fabric,REPS
+46,reps,allreduce,0,5000.0,41.8245,44.0,256,100.0,Symmetric Fabric,REPS
+47,reps,allreduce,0,5000.0,46.3388,75.0,256,100.0,Symmetric Fabric,REPS
+48,reps,allreduce,0,5000.0,42.2259,47.0,256,100.0,Symmetric Fabric,REPS
+49,reps,allreduce,0,5000.0,42.0127,44.0,256,100.0,Symmetric Fabric,REPS
+50,reps,allreduce,0,5000.0,41.9153,44.0,256,100.0,Symmetric Fabric,REPS
+51,reps,allreduce,0,5000.0,42.073,45.0,253,98.8281,Symmetric Fabric,REPS
+52,reps,allreduce,0,5000.0,41.682,48.0,256,100.0,Symmetric Fabric,REPS
+53,reps,allreduce,0,5000.0,42.0851,47.0,256,100.0,Symmetric Fabric,REPS
+54,reps,allreduce,0,5000.0,41.7778,44.0,254,99.2188,Symmetric Fabric,REPS
+55,reps,allreduce,0,5000.0,46.321,87.0,256,100.0,Symmetric Fabric,REPS
+56,reps,allreduce,0,5000.0,42.3891,47.0,256,100.0,Symmetric Fabric,REPS
+57,reps,allreduce,0,5000.0,42.0,47.0,256,100.0,Symmetric Fabric,REPS
+58,reps,allreduce,0,5000.0,41.9322,44.0,256,100.0,Symmetric Fabric,REPS
+59,reps,allreduce,0,5000.0,41.9064,44.0,256,100.0,Symmetric Fabric,REPS
+60,reps,allreduce,0,5000.0,41.7265,48.0,256,100.0,Symmetric Fabric,REPS
+61,reps,allreduce,0,5000.0,42.4678,47.0,256,100.0,Symmetric Fabric,REPS
+62,reps,allreduce,0,5000.0,41.7695,44.0,256,100.0,Symmetric Fabric,REPS
+63,reps,allreduce,0,5000.0,46.3833,75.0,256,100.0,Symmetric Fabric,REPS
+64,reps,allreduce,0,5000.0,42.3178,47.0,256,100.0,Symmetric Fabric,REPS
+65,reps,allreduce,0,5000.0,42.1314,47.0,256,100.0,Symmetric Fabric,REPS
+66,reps,allreduce,0,5000.0,41.9156,46.0,256,100.0,Symmetric Fabric,REPS
+67,reps,allreduce,0,5000.0,42.0085,44.0,256,100.0,Symmetric Fabric,REPS
+68,reps,allreduce,0,5000.0,42.0043,47.0,256,100.0,Symmetric Fabric,REPS
+69,reps,allreduce,0,5000.0,42.2979,48.0,256,100.0,Symmetric Fabric,REPS
+70,reps,allreduce,0,5000.0,41.5574,44.0,255,99.6094,Symmetric Fabric,REPS
+71,reps,allreduce,0,5000.0,45.8797,78.0,256,100.0,Symmetric Fabric,REPS
+72,reps,allreduce,0,5000.0,42.4076,47.0,256,100.0,Symmetric Fabric,REPS
+73,reps,allreduce,0,5000.0,42.0085,45.0,256,100.0,Symmetric Fabric,REPS
+74,reps,allreduce,0,5000.0,42.0894,47.0,256,100.0,Symmetric Fabric,REPS
+75,reps,allreduce,0,5000.0,41.9874,47.0,256,100.0,Symmetric Fabric,REPS
+76,reps,allreduce,0,5000.0,41.817,47.0,256,100.0,Symmetric Fabric,REPS
+77,reps,allreduce,0,5000.0,42.3602,47.0,256,100.0,Symmetric Fabric,REPS
+78,reps,allreduce,0,5000.0,41.3745,44.0,254,99.2188,Symmetric Fabric,REPS
+79,reps,allreduce,0,5000.0,46.4477,87.0,256,100.0,Symmetric Fabric,REPS
+80,reps,allreduce,0,5000.0,42.2656,47.0,256,100.0,Symmetric Fabric,REPS
+81,reps,allreduce,0,5000.0,42.0339,47.0,256,100.0,Symmetric Fabric,REPS
+82,reps,allreduce,0,5000.0,42.0928,47.0,256,100.0,Symmetric Fabric,REPS
+83,reps,allreduce,0,5000.0,42.0759,47.0,256,100.0,Symmetric Fabric,REPS
+84,reps,allreduce,0,5000.0,41.822,48.0,256,100.0,Symmetric Fabric,REPS
+85,reps,allreduce,0,5000.0,42.3405,48.0,256,100.0,Symmetric Fabric,REPS
+86,reps,allreduce,0,5000.0,41.6667,44.0,256,100.0,Symmetric Fabric,REPS
+87,reps,allreduce,0,5000.0,46.25,76.0,256,100.0,Symmetric Fabric,REPS
+88,reps,allreduce,0,5000.0,42.0628,47.0,256,100.0,Symmetric Fabric,REPS
+89,reps,allreduce,0,5000.0,41.8771,47.0,256,100.0,Symmetric Fabric,REPS
+90,reps,allreduce,0,5000.0,41.9103,47.0,256,100.0,Symmetric Fabric,REPS
+91,reps,allreduce,0,5000.0,42.034,47.0,256,100.0,Symmetric Fabric,REPS
+92,reps,allreduce,0,5000.0,41.867,44.0,256,100.0,Symmetric Fabric,REPS
+93,reps,allreduce,0,5000.0,42.625,48.0,256,100.0,Symmetric Fabric,REPS
+94,reps,allreduce,0,5000.0,41.5691,44.0,256,100.0,Symmetric Fabric,REPS
+95,reps,allreduce,0,5000.0,46.6933,88.0,256,100.0,Symmetric Fabric,REPS
+96,reps,allreduce,0,5000.0,42.2363,47.0,255,99.6094,Symmetric Fabric,REPS
+97,reps,allreduce,0,5000.0,42.0213,47.0,255,99.6094,Symmetric Fabric,REPS
+98,reps,allreduce,0,5000.0,41.9325,47.0,256,100.0,Symmetric Fabric,REPS
+99,reps,allreduce,0,5000.0,41.9489,44.0,253,98.8281,Symmetric Fabric,REPS
+100,reps,allreduce,0,5000.0,42.0687,44.0,256,100.0,Symmetric Fabric,REPS
+101,reps,allreduce,0,5000.0,42.2894,48.0,256,100.0,Symmetric Fabric,REPS
+102,reps,allreduce,0,5000.0,41.4545,44.0,256,100.0,Symmetric Fabric,REPS
+103,reps,allreduce,0,5000.0,46.2571,86.0,256,100.0,Symmetric Fabric,REPS
+104,reps,allreduce,0,5000.0,42.3782,47.0,256,100.0,Symmetric Fabric,REPS
+105,reps,allreduce,0,5000.0,42.0295,47.0,253,98.8281,Symmetric Fabric,REPS
+106,reps,allreduce,0,5000.0,41.983,47.0,256,100.0,Symmetric Fabric,REPS
+107,reps,allreduce,0,5000.0,42.0844,47.0,256,100.0,Symmetric Fabric,REPS
+108,reps,allreduce,0,5000.0,41.8889,47.0,256,100.0,Symmetric Fabric,REPS
+109,reps,allreduce,0,5000.0,42.3718,48.0,256,100.0,Symmetric Fabric,REPS
+110,reps,allreduce,0,5000.0,41.6888,44.0,256,100.0,Symmetric Fabric,REPS
+111,reps,allreduce,0,5000.0,46.177,84.0,256,100.0,Symmetric Fabric,REPS
+112,reps,allreduce,0,5000.0,42.3671,46.0,256,100.0,Symmetric Fabric,REPS
+113,reps,allreduce,0,5000.0,42.1404,47.0,254,99.2188,Symmetric Fabric,REPS
+114,reps,allreduce,0,5000.0,42.0598,47.0,256,100.0,Symmetric Fabric,REPS
+115,reps,allreduce,0,5000.0,42.1068,45.0,255,99.6094,Symmetric Fabric,REPS
+116,reps,allreduce,0,5000.0,41.7821,44.0,256,100.0,Symmetric Fabric,REPS
+117,reps,allreduce,0,5000.0,42.4764,48.0,256,100.0,Symmetric Fabric,REPS
+118,reps,allreduce,0,5000.0,41.5537,44.0,254,99.2188,Symmetric Fabric,REPS
+119,reps,allreduce,0,5000.0,46.2531,76.0,256,100.0,Symmetric Fabric,REPS
+120,reps,allreduce,0,5000.0,42.1632,47.0,256,100.0,Symmetric Fabric,REPS
+121,reps,allreduce,0,5000.0,41.9492,46.0,256,100.0,Symmetric Fabric,REPS
+122,reps,allreduce,0,5000.0,42.1229,47.0,256,100.0,Symmetric Fabric,REPS
+123,reps,allreduce,0,5000.0,42.0687,47.0,256,100.0,Symmetric Fabric,REPS
+124,reps,allreduce,0,5000.0,41.8766,47.0,256,100.0,Symmetric Fabric,REPS
+125,reps,allreduce,0,5000.0,42.5319,47.0,256,100.0,Symmetric Fabric,REPS
+126,reps,allreduce,0,5000.0,41.6694,44.0,255,99.6094,Symmetric Fabric,REPS
+127,reps,allreduce,0,5000.0,45.8101,84.0,256,100.0,Symmetric Fabric,REPS
+0,rpes,allreduce,0,5000.0,38.7353,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+1,rpes,allreduce,0,5000.0,38.7143,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+2,rpes,allreduce,0,5000.0,38.5357,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+3,rpes,allreduce,0,5000.0,38.9222,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+4,rpes,allreduce,0,5000.0,38.9697,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+5,rpes,allreduce,0,5000.0,38.0234,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+6,rpes,allreduce,0,5000.0,34.3281,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+7,rpes,allreduce,0,5000.0,40.6879,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+8,rpes,allreduce,0,5000.0,39.4412,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+9,rpes,allreduce,0,5000.0,38.6084,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+10,rpes,allreduce,0,5000.0,38.8047,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+11,rpes,allreduce,0,5000.0,38.6607,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+12,rpes,allreduce,0,5000.0,38.6205,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+13,rpes,allreduce,0,5000.0,38.6488,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+14,rpes,allreduce,0,5000.0,37.2,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+15,rpes,allreduce,0,5000.0,41.5106,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+16,rpes,allreduce,0,5000.0,38.741,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+17,rpes,allreduce,0,5000.0,38.7738,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+18,rpes,allreduce,0,5000.0,38.7738,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+19,rpes,allreduce,0,5000.0,38.5697,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+20,rpes,allreduce,0,5000.0,38.9461,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+21,rpes,allreduce,0,5000.0,38.1782,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+22,rpes,allreduce,0,5000.0,34.7968,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+23,rpes,allreduce,0,5000.0,40.6047,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+24,rpes,allreduce,0,5000.0,39.1345,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+25,rpes,allreduce,0,5000.0,38.8554,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+26,rpes,allreduce,0,5000.0,38.759,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+27,rpes,allreduce,0,5000.0,38.5273,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+28,rpes,allreduce,0,5000.0,38.4192,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+29,rpes,allreduce,0,5000.0,38.5273,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+30,rpes,allreduce,0,5000.0,37.2335,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+31,rpes,allreduce,0,5000.0,41.5922,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+32,rpes,allreduce,0,5000.0,39.9096,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+33,rpes,allreduce,0,5000.0,38.6786,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+34,rpes,allreduce,0,5000.0,38.8494,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+35,rpes,allreduce,0,5000.0,38.7126,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+36,rpes,allreduce,0,5000.0,38.8494,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+37,rpes,allreduce,0,5000.0,44.0573,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+38,rpes,allreduce,0,5000.0,33.0923,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+39,rpes,allreduce,0,5000.0,39.6304,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+40,rpes,allreduce,0,5000.0,38.8571,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+41,rpes,allreduce,0,5000.0,38.6446,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+42,rpes,allreduce,0,5000.0,38.4036,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+43,rpes,allreduce,0,5000.0,38.6265,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+44,rpes,allreduce,0,5000.0,38.8012,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+45,rpes,allreduce,0,5000.0,38.4158,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+46,rpes,allreduce,0,5000.0,35.6994,54.0,232,90.625,Symmetric Fabric,UET + RPES (Proposed)
+47,rpes,allreduce,0,5000.0,39.4317,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+48,rpes,allreduce,0,5000.0,38.6726,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+49,rpes,allreduce,0,5000.0,38.5655,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+50,rpes,allreduce,0,5000.0,38.6627,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+51,rpes,allreduce,0,5000.0,38.8084,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+52,rpes,allreduce,0,5000.0,38.7048,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+53,rpes,allreduce,0,5000.0,38.8817,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+54,rpes,allreduce,0,5000.0,37.4226,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+55,rpes,allreduce,0,5000.0,41.3481,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+56,rpes,allreduce,0,5000.0,39.8193,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+57,rpes,allreduce,0,5000.0,38.8383,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+58,rpes,allreduce,0,5000.0,38.6325,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+59,rpes,allreduce,0,5000.0,38.6886,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+60,rpes,allreduce,0,5000.0,38.5476,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+61,rpes,allreduce,0,5000.0,43.9937,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+62,rpes,allreduce,0,5000.0,33.3969,54.0,255,99.6094,Symmetric Fabric,UET + RPES (Proposed)
+63,rpes,allreduce,0,5000.0,39.4341,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+64,rpes,allreduce,0,5000.0,38.7765,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+65,rpes,allreduce,0,5000.0,38.6946,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+66,rpes,allreduce,0,5000.0,38.6272,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+67,rpes,allreduce,0,5000.0,38.5697,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+68,rpes,allreduce,0,5000.0,38.6391,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+69,rpes,allreduce,0,5000.0,38.9036,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+70,rpes,allreduce,0,5000.0,37.9659,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+71,rpes,allreduce,0,5000.0,39.3315,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+72,rpes,allreduce,0,5000.0,38.8144,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+73,rpes,allreduce,0,5000.0,38.6024,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+74,rpes,allreduce,0,5000.0,38.5879,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+75,rpes,allreduce,0,5000.0,38.5655,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+76,rpes,allreduce,0,5000.0,38.6747,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+77,rpes,allreduce,0,5000.0,39.0363,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+78,rpes,allreduce,0,5000.0,34.0216,54.0,244,95.3125,Symmetric Fabric,UET + RPES (Proposed)
+79,rpes,allreduce,0,5000.0,39.8686,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+80,rpes,allreduce,0,5000.0,38.5588,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+81,rpes,allreduce,0,5000.0,38.7066,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+82,rpes,allreduce,0,5000.0,38.6287,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+83,rpes,allreduce,0,5000.0,38.5697,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+84,rpes,allreduce,0,5000.0,38.5476,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+85,rpes,allreduce,0,5000.0,38.5697,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+86,rpes,allreduce,0,5000.0,37.4882,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+87,rpes,allreduce,0,5000.0,41.2717,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+88,rpes,allreduce,0,5000.0,40.0898,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+89,rpes,allreduce,0,5000.0,38.5091,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+90,rpes,allreduce,0,5000.0,38.8133,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+91,rpes,allreduce,0,5000.0,38.4695,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+92,rpes,allreduce,0,5000.0,38.8,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+93,rpes,allreduce,0,5000.0,38.5679,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+94,rpes,allreduce,0,5000.0,37.1361,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+95,rpes,allreduce,0,5000.0,41.9341,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+96,rpes,allreduce,0,5000.0,39.9578,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+97,rpes,allreduce,0,5000.0,38.8675,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+98,rpes,allreduce,0,5000.0,38.6061,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+99,rpes,allreduce,0,5000.0,38.6946,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+100,rpes,allreduce,0,5000.0,38.9702,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+101,rpes,allreduce,0,5000.0,40.2527,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+102,rpes,allreduce,0,5000.0,36.3011,54.0,234,91.4062,Symmetric Fabric,UET + RPES (Proposed)
+103,rpes,allreduce,0,5000.0,38.9053,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+104,rpes,allreduce,0,5000.0,39.1353,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+105,rpes,allreduce,0,5000.0,38.8735,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+106,rpes,allreduce,0,5000.0,38.6446,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+107,rpes,allreduce,0,5000.0,38.6024,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+108,rpes,allreduce,0,5000.0,38.5455,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+109,rpes,allreduce,0,5000.0,38.6587,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+110,rpes,allreduce,0,5000.0,37.3977,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+111,rpes,allreduce,0,5000.0,41.6022,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+112,rpes,allreduce,0,5000.0,40.0182,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+113,rpes,allreduce,0,5000.0,38.7108,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+114,rpes,allreduce,0,5000.0,38.8155,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+115,rpes,allreduce,0,5000.0,38.9102,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+116,rpes,allreduce,0,5000.0,38.6627,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+117,rpes,allreduce,0,5000.0,38.5152,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+118,rpes,allreduce,0,5000.0,37.6512,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+119,rpes,allreduce,0,5000.0,40.4451,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+120,rpes,allreduce,0,5000.0,39.3393,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+121,rpes,allreduce,0,5000.0,38.7561,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+122,rpes,allreduce,0,5000.0,38.7143,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+123,rpes,allreduce,0,5000.0,38.7679,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+124,rpes,allreduce,0,5000.0,38.8922,51.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+125,rpes,allreduce,0,5000.0,38.5824,52.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+126,rpes,allreduce,0,5000.0,35.3135,54.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+127,rpes,allreduce,0,5000.0,39.9831,53.0,256,100.0,Symmetric Fabric,UET + RPES (Proposed)
+0,rocev2,allreduce,1,5000.0,42.1714,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+1,rocev2,allreduce,1,5000.0,42.1064,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+2,rocev2,allreduce,1,5000.0,42.0127,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+3,rocev2,allreduce,1,5000.0,42.1709,45.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+4,rocev2,allreduce,1,5000.0,39.4979,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+5,rocev2,allreduce,1,5000.0,39.8356,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+6,rocev2,allreduce,1,5000.0,32.9669,44.0,120,46.875,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+7,rocev2,allreduce,1,5000.0,186.9085,309.0,178,69.5312,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+8,rocev2,allreduce,1,5000.0,42.2672,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+9,rocev2,allreduce,1,5000.0,42.0333,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+10,rocev2,allreduce,1,5000.0,42.0468,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+11,rocev2,allreduce,1,5000.0,42.1603,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+12,rocev2,allreduce,1,5000.0,39.6318,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+13,rocev2,allreduce,1,5000.0,38.819,65.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+14,rocev2,allreduce,1,5000.0,33.0041,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+15,rocev2,allreduce,1,5000.0,183.3467,304.0,177,69.1406,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+16,rocev2,allreduce,1,5000.0,42.17,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+17,rocev2,allreduce,1,5000.0,42.1064,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+18,rocev2,allreduce,1,5000.0,42.0636,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+19,rocev2,allreduce,1,5000.0,42.1548,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+20,rocev2,allreduce,1,5000.0,39.3333,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+21,rocev2,allreduce,1,5000.0,45.135,67.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+22,rocev2,allreduce,1,5000.0,32.971,44.0,122,47.6562,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+23,rocev2,allreduce,1,5000.0,185.5034,312.0,177,69.1406,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+24,rocev2,allreduce,1,5000.0,42.2764,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+25,rocev2,allreduce,1,5000.0,41.9745,46.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+26,rocev2,allreduce,1,5000.0,41.8809,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+27,rocev2,allreduce,1,5000.0,41.9702,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+28,rocev2,allreduce,1,5000.0,39.8178,44.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+29,rocev2,allreduce,1,5000.0,46.0581,62.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+30,rocev2,allreduce,1,5000.0,32.9628,44.0,121,47.2656,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+31,rocev2,allreduce,1,5000.0,185.8312,300.0,176,68.75,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+32,rocev2,allreduce,1,5000.0,42.1377,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+33,rocev2,allreduce,1,5000.0,42.0042,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+34,rocev2,allreduce,1,5000.0,42.0426,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+35,rocev2,allreduce,1,5000.0,42.3777,46.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+36,rocev2,allreduce,1,5000.0,39.3445,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+37,rocev2,allreduce,1,5000.0,46.6356,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+38,rocev2,allreduce,1,5000.0,33.1012,44.0,136,53.125,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+39,rocev2,allreduce,1,5000.0,183.9329,316.0,173,67.5781,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+40,rocev2,allreduce,1,5000.0,42.2541,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+41,rocev2,allreduce,1,5000.0,42.0894,48.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+42,rocev2,allreduce,1,5000.0,42.0546,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+43,rocev2,allreduce,1,5000.0,42.1545,44.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+44,rocev2,allreduce,1,5000.0,39.458,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+45,rocev2,allreduce,1,5000.0,45.9652,63.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+46,rocev2,allreduce,1,5000.0,33.1016,44.0,126,49.2188,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+47,rocev2,allreduce,1,5000.0,186.5724,317.0,175,68.3594,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+48,rocev2,allreduce,1,5000.0,42.417,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+49,rocev2,allreduce,1,5000.0,42.1181,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+50,rocev2,allreduce,1,5000.0,41.9153,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+51,rocev2,allreduce,1,5000.0,42.2241,45.0,253,98.8281,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+52,rocev2,allreduce,1,5000.0,39.4375,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+53,rocev2,allreduce,1,5000.0,45.4518,66.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+54,rocev2,allreduce,1,5000.0,32.9669,44.0,121,47.2656,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+55,rocev2,allreduce,1,5000.0,184.302,302.0,172,67.1875,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+56,rocev2,allreduce,1,5000.0,42.1951,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+57,rocev2,allreduce,1,5000.0,42.0502,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+58,rocev2,allreduce,1,5000.0,41.962,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+59,rocev2,allreduce,1,5000.0,42.0769,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+60,rocev2,allreduce,1,5000.0,39.5915,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+61,rocev2,allreduce,1,5000.0,45.1355,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+62,rocev2,allreduce,1,5000.0,33.0287,44.0,131,51.1719,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+63,rocev2,allreduce,1,5000.0,184.2649,297.0,174,67.9688,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+64,rocev2,allreduce,1,5000.0,42.2033,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+65,rocev2,allreduce,1,5000.0,42.1453,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+66,rocev2,allreduce,1,5000.0,41.9156,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+67,rocev2,allreduce,1,5000.0,42.1164,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+68,rocev2,allreduce,1,5000.0,39.661,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+69,rocev2,allreduce,1,5000.0,41.2,65.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+70,rocev2,allreduce,1,5000.0,32.9835,44.0,120,46.875,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+71,rocev2,allreduce,1,5000.0,183.0676,298.0,174,67.9688,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+72,rocev2,allreduce,1,5000.0,42.1557,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+73,rocev2,allreduce,1,5000.0,42.1239,45.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+74,rocev2,allreduce,1,5000.0,42.0894,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+75,rocev2,allreduce,1,5000.0,42.1308,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+76,rocev2,allreduce,1,5000.0,39.7689,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+77,rocev2,allreduce,1,5000.0,46.2857,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+78,rocev2,allreduce,1,5000.0,32.8954,44.0,118,46.0938,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+79,rocev2,allreduce,1,5000.0,186.8896,308.0,180,70.3125,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+80,rocev2,allreduce,1,5000.0,42.1951,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+81,rocev2,allreduce,1,5000.0,42.0596,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+82,rocev2,allreduce,1,5000.0,42.072,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+83,rocev2,allreduce,1,5000.0,42.1715,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+84,rocev2,allreduce,1,5000.0,39.7269,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+85,rocev2,allreduce,1,5000.0,46.1577,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+86,rocev2,allreduce,1,5000.0,33.0123,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+87,rocev2,allreduce,1,5000.0,185.3896,296.0,173,67.5781,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+88,rocev2,allreduce,1,5000.0,41.8374,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+89,rocev2,allreduce,1,5000.0,41.9576,48.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+90,rocev2,allreduce,1,5000.0,41.9103,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+91,rocev2,allreduce,1,5000.0,42.0212,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+92,rocev2,allreduce,1,5000.0,39.9072,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+93,rocev2,allreduce,1,5000.0,45.8797,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+94,rocev2,allreduce,1,5000.0,32.9292,44.0,122,47.6562,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+95,rocev2,allreduce,1,5000.0,184.3974,294.0,174,67.9688,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+96,rocev2,allreduce,1,5000.0,42.1878,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+97,rocev2,allreduce,1,5000.0,42.1277,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+98,rocev2,allreduce,1,5000.0,41.958,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+99,rocev2,allreduce,1,5000.0,42.0258,44.0,253,98.8281,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+100,rocev2,allreduce,1,5000.0,39.8235,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+101,rocev2,allreduce,1,5000.0,45.5756,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+102,rocev2,allreduce,1,5000.0,32.9,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+103,rocev2,allreduce,1,5000.0,185.1961,294.0,176,68.75,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+104,rocev2,allreduce,1,5000.0,42.2204,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+105,rocev2,allreduce,1,5000.0,42.1308,47.0,253,98.8281,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+106,rocev2,allreduce,1,5000.0,41.9615,45.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+107,rocev2,allreduce,1,5000.0,42.135,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+108,rocev2,allreduce,1,5000.0,39.5021,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+109,rocev2,allreduce,1,5000.0,44.8122,65.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+110,rocev2,allreduce,1,5000.0,33.0328,44.0,129,50.3906,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+111,rocev2,allreduce,1,5000.0,184.0265,307.0,175,68.3594,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+112,rocev2,allreduce,1,5000.0,42.2632,46.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+113,rocev2,allreduce,1,5000.0,42.1447,45.0,253,98.8281,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+114,rocev2,allreduce,1,5000.0,42.0598,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+115,rocev2,allreduce,1,5000.0,42.1795,45.0,255,99.6094,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+116,rocev2,allreduce,1,5000.0,39.5823,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+117,rocev2,allreduce,1,5000.0,46.0269,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+118,rocev2,allreduce,1,5000.0,32.9375,44.0,118,46.0938,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+119,rocev2,allreduce,1,5000.0,186.3618,310.0,172,67.1875,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+120,rocev2,allreduce,1,5000.0,42.2794,48.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+121,rocev2,allreduce,1,5000.0,42.0254,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+122,rocev2,allreduce,1,5000.0,42.1229,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+123,rocev2,allreduce,1,5000.0,42.1624,47.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+124,rocev2,allreduce,1,5000.0,39.6456,44.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+125,rocev2,allreduce,1,5000.0,45.913,64.0,256,100.0,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+126,rocev2,allreduce,1,5000.0,32.9461,44.0,120,46.875,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+127,rocev2,allreduce,1,5000.0,183.3851,303.0,178,69.5312,Asymmetric (Spine-0 Degraded),RoCEv2 (ECMP)
+0,uet,allreduce,1,5000.0,42.1714,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+1,uet,allreduce,1,5000.0,42.1064,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+2,uet,allreduce,1,5000.0,42.0127,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+3,uet,allreduce,1,5000.0,42.1709,45.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+4,uet,allreduce,1,5000.0,39.4979,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+5,uet,allreduce,1,5000.0,39.8356,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+6,uet,allreduce,1,5000.0,32.9669,44.0,120,46.875,Asymmetric (Spine-0 Degraded),Standard UET
+7,uet,allreduce,1,5000.0,186.9085,309.0,178,69.5312,Asymmetric (Spine-0 Degraded),Standard UET
+8,uet,allreduce,1,5000.0,42.2672,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+9,uet,allreduce,1,5000.0,42.0333,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+10,uet,allreduce,1,5000.0,42.0468,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+11,uet,allreduce,1,5000.0,42.1603,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+12,uet,allreduce,1,5000.0,39.6318,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+13,uet,allreduce,1,5000.0,38.819,65.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+14,uet,allreduce,1,5000.0,33.0041,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),Standard UET
+15,uet,allreduce,1,5000.0,183.3467,304.0,177,69.1406,Asymmetric (Spine-0 Degraded),Standard UET
+16,uet,allreduce,1,5000.0,42.17,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+17,uet,allreduce,1,5000.0,42.1064,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+18,uet,allreduce,1,5000.0,42.0636,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+19,uet,allreduce,1,5000.0,42.1548,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+20,uet,allreduce,1,5000.0,39.3333,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+21,uet,allreduce,1,5000.0,45.135,67.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+22,uet,allreduce,1,5000.0,32.971,44.0,122,47.6562,Asymmetric (Spine-0 Degraded),Standard UET
+23,uet,allreduce,1,5000.0,185.5034,312.0,177,69.1406,Asymmetric (Spine-0 Degraded),Standard UET
+24,uet,allreduce,1,5000.0,42.2764,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+25,uet,allreduce,1,5000.0,41.9745,46.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+26,uet,allreduce,1,5000.0,41.8809,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+27,uet,allreduce,1,5000.0,41.9702,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+28,uet,allreduce,1,5000.0,39.8178,44.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+29,uet,allreduce,1,5000.0,46.0581,62.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+30,uet,allreduce,1,5000.0,32.9628,44.0,121,47.2656,Asymmetric (Spine-0 Degraded),Standard UET
+31,uet,allreduce,1,5000.0,185.8312,300.0,176,68.75,Asymmetric (Spine-0 Degraded),Standard UET
+32,uet,allreduce,1,5000.0,42.1377,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+33,uet,allreduce,1,5000.0,42.0042,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+34,uet,allreduce,1,5000.0,42.0426,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+35,uet,allreduce,1,5000.0,42.3777,46.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+36,uet,allreduce,1,5000.0,39.3445,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+37,uet,allreduce,1,5000.0,46.6356,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+38,uet,allreduce,1,5000.0,33.1012,44.0,136,53.125,Asymmetric (Spine-0 Degraded),Standard UET
+39,uet,allreduce,1,5000.0,183.9329,316.0,173,67.5781,Asymmetric (Spine-0 Degraded),Standard UET
+40,uet,allreduce,1,5000.0,42.2541,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+41,uet,allreduce,1,5000.0,42.0894,48.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+42,uet,allreduce,1,5000.0,42.0546,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+43,uet,allreduce,1,5000.0,42.1545,44.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+44,uet,allreduce,1,5000.0,39.458,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+45,uet,allreduce,1,5000.0,45.9652,63.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+46,uet,allreduce,1,5000.0,33.1016,44.0,126,49.2188,Asymmetric (Spine-0 Degraded),Standard UET
+47,uet,allreduce,1,5000.0,186.5724,317.0,175,68.3594,Asymmetric (Spine-0 Degraded),Standard UET
+48,uet,allreduce,1,5000.0,42.417,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+49,uet,allreduce,1,5000.0,42.1181,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+50,uet,allreduce,1,5000.0,41.9153,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+51,uet,allreduce,1,5000.0,42.2241,45.0,253,98.8281,Asymmetric (Spine-0 Degraded),Standard UET
+52,uet,allreduce,1,5000.0,39.4375,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+53,uet,allreduce,1,5000.0,45.4518,66.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+54,uet,allreduce,1,5000.0,32.9669,44.0,121,47.2656,Asymmetric (Spine-0 Degraded),Standard UET
+55,uet,allreduce,1,5000.0,184.302,302.0,172,67.1875,Asymmetric (Spine-0 Degraded),Standard UET
+56,uet,allreduce,1,5000.0,42.1951,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+57,uet,allreduce,1,5000.0,42.0502,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+58,uet,allreduce,1,5000.0,41.962,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+59,uet,allreduce,1,5000.0,42.0769,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+60,uet,allreduce,1,5000.0,39.5915,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+61,uet,allreduce,1,5000.0,45.1355,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+62,uet,allreduce,1,5000.0,33.0287,44.0,131,51.1719,Asymmetric (Spine-0 Degraded),Standard UET
+63,uet,allreduce,1,5000.0,184.2649,297.0,174,67.9688,Asymmetric (Spine-0 Degraded),Standard UET
+64,uet,allreduce,1,5000.0,42.2033,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+65,uet,allreduce,1,5000.0,42.1453,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+66,uet,allreduce,1,5000.0,41.9156,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+67,uet,allreduce,1,5000.0,42.1164,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+68,uet,allreduce,1,5000.0,39.661,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+69,uet,allreduce,1,5000.0,41.2,65.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+70,uet,allreduce,1,5000.0,32.9835,44.0,120,46.875,Asymmetric (Spine-0 Degraded),Standard UET
+71,uet,allreduce,1,5000.0,183.0676,298.0,174,67.9688,Asymmetric (Spine-0 Degraded),Standard UET
+72,uet,allreduce,1,5000.0,42.1557,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+73,uet,allreduce,1,5000.0,42.1239,45.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+74,uet,allreduce,1,5000.0,42.0894,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+75,uet,allreduce,1,5000.0,42.1308,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+76,uet,allreduce,1,5000.0,39.7689,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+77,uet,allreduce,1,5000.0,46.2857,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+78,uet,allreduce,1,5000.0,32.8954,44.0,118,46.0938,Asymmetric (Spine-0 Degraded),Standard UET
+79,uet,allreduce,1,5000.0,186.8896,308.0,180,70.3125,Asymmetric (Spine-0 Degraded),Standard UET
+80,uet,allreduce,1,5000.0,42.1951,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+81,uet,allreduce,1,5000.0,42.0596,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+82,uet,allreduce,1,5000.0,42.072,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+83,uet,allreduce,1,5000.0,42.1715,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+84,uet,allreduce,1,5000.0,39.7269,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+85,uet,allreduce,1,5000.0,46.1577,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+86,uet,allreduce,1,5000.0,33.0123,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),Standard UET
+87,uet,allreduce,1,5000.0,185.3896,296.0,173,67.5781,Asymmetric (Spine-0 Degraded),Standard UET
+88,uet,allreduce,1,5000.0,41.8374,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+89,uet,allreduce,1,5000.0,41.9576,48.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+90,uet,allreduce,1,5000.0,41.9103,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+91,uet,allreduce,1,5000.0,42.0212,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+92,uet,allreduce,1,5000.0,39.9072,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+93,uet,allreduce,1,5000.0,45.8797,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+94,uet,allreduce,1,5000.0,32.9292,44.0,122,47.6562,Asymmetric (Spine-0 Degraded),Standard UET
+95,uet,allreduce,1,5000.0,184.3974,294.0,174,67.9688,Asymmetric (Spine-0 Degraded),Standard UET
+96,uet,allreduce,1,5000.0,42.1878,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+97,uet,allreduce,1,5000.0,42.1277,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+98,uet,allreduce,1,5000.0,41.958,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+99,uet,allreduce,1,5000.0,42.0258,44.0,253,98.8281,Asymmetric (Spine-0 Degraded),Standard UET
+100,uet,allreduce,1,5000.0,39.8235,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+101,uet,allreduce,1,5000.0,45.5756,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+102,uet,allreduce,1,5000.0,32.9,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),Standard UET
+103,uet,allreduce,1,5000.0,185.1961,294.0,176,68.75,Asymmetric (Spine-0 Degraded),Standard UET
+104,uet,allreduce,1,5000.0,42.2204,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+105,uet,allreduce,1,5000.0,42.1308,47.0,253,98.8281,Asymmetric (Spine-0 Degraded),Standard UET
+106,uet,allreduce,1,5000.0,41.9615,45.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+107,uet,allreduce,1,5000.0,42.135,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+108,uet,allreduce,1,5000.0,39.5021,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+109,uet,allreduce,1,5000.0,44.8122,65.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+110,uet,allreduce,1,5000.0,33.0328,44.0,129,50.3906,Asymmetric (Spine-0 Degraded),Standard UET
+111,uet,allreduce,1,5000.0,184.0265,307.0,175,68.3594,Asymmetric (Spine-0 Degraded),Standard UET
+112,uet,allreduce,1,5000.0,42.2632,46.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+113,uet,allreduce,1,5000.0,42.1447,45.0,253,98.8281,Asymmetric (Spine-0 Degraded),Standard UET
+114,uet,allreduce,1,5000.0,42.0598,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+115,uet,allreduce,1,5000.0,42.1795,45.0,255,99.6094,Asymmetric (Spine-0 Degraded),Standard UET
+116,uet,allreduce,1,5000.0,39.5823,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+117,uet,allreduce,1,5000.0,46.0269,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+118,uet,allreduce,1,5000.0,32.9375,44.0,118,46.0938,Asymmetric (Spine-0 Degraded),Standard UET
+119,uet,allreduce,1,5000.0,186.3618,310.0,172,67.1875,Asymmetric (Spine-0 Degraded),Standard UET
+120,uet,allreduce,1,5000.0,42.2794,48.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+121,uet,allreduce,1,5000.0,42.0254,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+122,uet,allreduce,1,5000.0,42.1229,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+123,uet,allreduce,1,5000.0,42.1624,47.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+124,uet,allreduce,1,5000.0,39.6456,44.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+125,uet,allreduce,1,5000.0,45.913,64.0,256,100.0,Asymmetric (Spine-0 Degraded),Standard UET
+126,uet,allreduce,1,5000.0,32.9461,44.0,120,46.875,Asymmetric (Spine-0 Degraded),Standard UET
+127,uet,allreduce,1,5000.0,183.3851,303.0,178,69.5312,Asymmetric (Spine-0 Degraded),Standard UET
+0,reps,allreduce,1,5000.0,42.1714,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+1,reps,allreduce,1,5000.0,42.1064,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+2,reps,allreduce,1,5000.0,42.0127,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+3,reps,allreduce,1,5000.0,42.1709,45.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+4,reps,allreduce,1,5000.0,39.4979,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+5,reps,allreduce,1,5000.0,39.8356,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+6,reps,allreduce,1,5000.0,32.9669,44.0,120,46.875,Asymmetric (Spine-0 Degraded),REPS
+7,reps,allreduce,1,5000.0,186.9085,309.0,178,69.5312,Asymmetric (Spine-0 Degraded),REPS
+8,reps,allreduce,1,5000.0,42.2672,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+9,reps,allreduce,1,5000.0,42.0333,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+10,reps,allreduce,1,5000.0,42.0468,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+11,reps,allreduce,1,5000.0,42.1603,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+12,reps,allreduce,1,5000.0,39.6318,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+13,reps,allreduce,1,5000.0,38.819,65.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+14,reps,allreduce,1,5000.0,33.0041,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),REPS
+15,reps,allreduce,1,5000.0,183.3467,304.0,177,69.1406,Asymmetric (Spine-0 Degraded),REPS
+16,reps,allreduce,1,5000.0,42.17,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+17,reps,allreduce,1,5000.0,42.1064,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+18,reps,allreduce,1,5000.0,42.0636,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+19,reps,allreduce,1,5000.0,42.1548,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+20,reps,allreduce,1,5000.0,39.3333,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+21,reps,allreduce,1,5000.0,45.135,67.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+22,reps,allreduce,1,5000.0,32.971,44.0,122,47.6562,Asymmetric (Spine-0 Degraded),REPS
+23,reps,allreduce,1,5000.0,185.5034,312.0,177,69.1406,Asymmetric (Spine-0 Degraded),REPS
+24,reps,allreduce,1,5000.0,42.2764,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+25,reps,allreduce,1,5000.0,41.9745,46.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+26,reps,allreduce,1,5000.0,41.8809,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+27,reps,allreduce,1,5000.0,41.9702,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+28,reps,allreduce,1,5000.0,39.8178,44.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+29,reps,allreduce,1,5000.0,46.0581,62.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+30,reps,allreduce,1,5000.0,32.9628,44.0,121,47.2656,Asymmetric (Spine-0 Degraded),REPS
+31,reps,allreduce,1,5000.0,185.8312,300.0,176,68.75,Asymmetric (Spine-0 Degraded),REPS
+32,reps,allreduce,1,5000.0,42.1377,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+33,reps,allreduce,1,5000.0,42.0042,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+34,reps,allreduce,1,5000.0,42.0426,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+35,reps,allreduce,1,5000.0,42.3777,46.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+36,reps,allreduce,1,5000.0,39.3445,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+37,reps,allreduce,1,5000.0,46.6356,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+38,reps,allreduce,1,5000.0,33.1012,44.0,136,53.125,Asymmetric (Spine-0 Degraded),REPS
+39,reps,allreduce,1,5000.0,183.9329,316.0,173,67.5781,Asymmetric (Spine-0 Degraded),REPS
+40,reps,allreduce,1,5000.0,42.2541,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+41,reps,allreduce,1,5000.0,42.0894,48.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+42,reps,allreduce,1,5000.0,42.0546,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+43,reps,allreduce,1,5000.0,42.1545,44.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+44,reps,allreduce,1,5000.0,39.458,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+45,reps,allreduce,1,5000.0,45.9652,63.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+46,reps,allreduce,1,5000.0,33.1016,44.0,126,49.2188,Asymmetric (Spine-0 Degraded),REPS
+47,reps,allreduce,1,5000.0,186.5724,317.0,175,68.3594,Asymmetric (Spine-0 Degraded),REPS
+48,reps,allreduce,1,5000.0,42.417,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+49,reps,allreduce,1,5000.0,42.1181,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+50,reps,allreduce,1,5000.0,41.9153,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+51,reps,allreduce,1,5000.0,42.2241,45.0,253,98.8281,Asymmetric (Spine-0 Degraded),REPS
+52,reps,allreduce,1,5000.0,39.4375,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+53,reps,allreduce,1,5000.0,45.4518,66.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+54,reps,allreduce,1,5000.0,32.9669,44.0,121,47.2656,Asymmetric (Spine-0 Degraded),REPS
+55,reps,allreduce,1,5000.0,184.302,302.0,172,67.1875,Asymmetric (Spine-0 Degraded),REPS
+56,reps,allreduce,1,5000.0,42.1951,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+57,reps,allreduce,1,5000.0,42.0502,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+58,reps,allreduce,1,5000.0,41.962,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+59,reps,allreduce,1,5000.0,42.0769,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+60,reps,allreduce,1,5000.0,39.5915,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+61,reps,allreduce,1,5000.0,45.1355,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+62,reps,allreduce,1,5000.0,33.0287,44.0,131,51.1719,Asymmetric (Spine-0 Degraded),REPS
+63,reps,allreduce,1,5000.0,184.2649,297.0,174,67.9688,Asymmetric (Spine-0 Degraded),REPS
+64,reps,allreduce,1,5000.0,42.2033,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+65,reps,allreduce,1,5000.0,42.1453,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+66,reps,allreduce,1,5000.0,41.9156,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+67,reps,allreduce,1,5000.0,42.1164,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+68,reps,allreduce,1,5000.0,39.661,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+69,reps,allreduce,1,5000.0,41.2,65.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+70,reps,allreduce,1,5000.0,32.9835,44.0,120,46.875,Asymmetric (Spine-0 Degraded),REPS
+71,reps,allreduce,1,5000.0,183.0676,298.0,174,67.9688,Asymmetric (Spine-0 Degraded),REPS
+72,reps,allreduce,1,5000.0,42.1557,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+73,reps,allreduce,1,5000.0,42.1239,45.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+74,reps,allreduce,1,5000.0,42.0894,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+75,reps,allreduce,1,5000.0,42.1308,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+76,reps,allreduce,1,5000.0,39.7689,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+77,reps,allreduce,1,5000.0,46.2857,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+78,reps,allreduce,1,5000.0,32.8954,44.0,118,46.0938,Asymmetric (Spine-0 Degraded),REPS
+79,reps,allreduce,1,5000.0,186.8896,308.0,180,70.3125,Asymmetric (Spine-0 Degraded),REPS
+80,reps,allreduce,1,5000.0,42.1951,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+81,reps,allreduce,1,5000.0,42.0596,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+82,reps,allreduce,1,5000.0,42.072,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+83,reps,allreduce,1,5000.0,42.1715,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+84,reps,allreduce,1,5000.0,39.7269,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+85,reps,allreduce,1,5000.0,46.1577,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+86,reps,allreduce,1,5000.0,33.0123,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),REPS
+87,reps,allreduce,1,5000.0,185.3896,296.0,173,67.5781,Asymmetric (Spine-0 Degraded),REPS
+88,reps,allreduce,1,5000.0,41.8374,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+89,reps,allreduce,1,5000.0,41.9576,48.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+90,reps,allreduce,1,5000.0,41.9103,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+91,reps,allreduce,1,5000.0,42.0212,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+92,reps,allreduce,1,5000.0,39.9072,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+93,reps,allreduce,1,5000.0,45.8797,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+94,reps,allreduce,1,5000.0,32.9292,44.0,122,47.6562,Asymmetric (Spine-0 Degraded),REPS
+95,reps,allreduce,1,5000.0,184.3974,294.0,174,67.9688,Asymmetric (Spine-0 Degraded),REPS
+96,reps,allreduce,1,5000.0,42.1878,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+97,reps,allreduce,1,5000.0,42.1277,47.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+98,reps,allreduce,1,5000.0,41.958,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+99,reps,allreduce,1,5000.0,42.0258,44.0,253,98.8281,Asymmetric (Spine-0 Degraded),REPS
+100,reps,allreduce,1,5000.0,39.8235,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+101,reps,allreduce,1,5000.0,45.5756,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+102,reps,allreduce,1,5000.0,32.9,44.0,124,48.4375,Asymmetric (Spine-0 Degraded),REPS
+103,reps,allreduce,1,5000.0,185.1961,294.0,176,68.75,Asymmetric (Spine-0 Degraded),REPS
+104,reps,allreduce,1,5000.0,42.2204,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+105,reps,allreduce,1,5000.0,42.1308,47.0,253,98.8281,Asymmetric (Spine-0 Degraded),REPS
+106,reps,allreduce,1,5000.0,41.9615,45.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+107,reps,allreduce,1,5000.0,42.135,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+108,reps,allreduce,1,5000.0,39.5021,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+109,reps,allreduce,1,5000.0,44.8122,65.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+110,reps,allreduce,1,5000.0,33.0328,44.0,129,50.3906,Asymmetric (Spine-0 Degraded),REPS
+111,reps,allreduce,1,5000.0,184.0265,307.0,175,68.3594,Asymmetric (Spine-0 Degraded),REPS
+112,reps,allreduce,1,5000.0,42.2632,46.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+113,reps,allreduce,1,5000.0,42.1447,45.0,253,98.8281,Asymmetric (Spine-0 Degraded),REPS
+114,reps,allreduce,1,5000.0,42.0598,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+115,reps,allreduce,1,5000.0,42.1795,45.0,255,99.6094,Asymmetric (Spine-0 Degraded),REPS
+116,reps,allreduce,1,5000.0,39.5823,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+117,reps,allreduce,1,5000.0,46.0269,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+118,reps,allreduce,1,5000.0,32.9375,44.0,118,46.0938,Asymmetric (Spine-0 Degraded),REPS
+119,reps,allreduce,1,5000.0,186.3618,310.0,172,67.1875,Asymmetric (Spine-0 Degraded),REPS
+120,reps,allreduce,1,5000.0,42.2794,48.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+121,reps,allreduce,1,5000.0,42.0254,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+122,reps,allreduce,1,5000.0,42.1229,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+123,reps,allreduce,1,5000.0,42.1624,47.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+124,reps,allreduce,1,5000.0,39.6456,44.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+125,reps,allreduce,1,5000.0,45.913,64.0,256,100.0,Asymmetric (Spine-0 Degraded),REPS
+126,reps,allreduce,1,5000.0,32.9461,44.0,120,46.875,Asymmetric (Spine-0 Degraded),REPS
+127,reps,allreduce,1,5000.0,183.3851,303.0,178,69.5312,Asymmetric (Spine-0 Degraded),REPS
+0,rpes,allreduce,1,5000.0,41.205,52.0,220,85.9375,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+1,rpes,allreduce,1,5000.0,38.4353,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+2,rpes,allreduce,1,5000.0,38.5655,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+3,rpes,allreduce,1,5000.0,38.9222,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+4,rpes,allreduce,1,5000.0,38.8614,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+5,rpes,allreduce,1,5000.0,35.5854,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+6,rpes,allreduce,1,5000.0,31.1612,44.0,151,58.9844,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+7,rpes,allreduce,1,5000.0,197.7679,315.0,169,66.0156,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+8,rpes,allreduce,1,5000.0,41.8839,52.0,226,88.2812,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+9,rpes,allreduce,1,5000.0,38.355,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+10,rpes,allreduce,1,5000.0,38.8107,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+11,rpes,allreduce,1,5000.0,38.6607,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+12,rpes,allreduce,1,5000.0,38.7305,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+13,rpes,allreduce,1,5000.0,36.2289,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+14,rpes,allreduce,1,5000.0,30.9519,44.0,152,59.375,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+15,rpes,allreduce,1,5000.0,197.1712,314.0,171,66.7969,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+16,rpes,allreduce,1,5000.0,41.2903,52.0,225,87.8906,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+17,rpes,allreduce,1,5000.0,38.4912,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+18,rpes,allreduce,1,5000.0,38.7798,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+19,rpes,allreduce,1,5000.0,38.5697,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+20,rpes,allreduce,1,5000.0,38.8512,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+21,rpes,allreduce,1,5000.0,35.6129,53.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+22,rpes,allreduce,1,5000.0,31.0809,44.0,153,59.7656,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+23,rpes,allreduce,1,5000.0,194.8598,308.0,169,66.0156,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+24,rpes,allreduce,1,5000.0,41.5677,52.0,223,87.1094,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+25,rpes,allreduce,1,5000.0,38.4294,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+26,rpes,allreduce,1,5000.0,38.8434,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+27,rpes,allreduce,1,5000.0,38.5152,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+28,rpes,allreduce,1,5000.0,38.5119,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+29,rpes,allreduce,1,5000.0,36.0,53.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+30,rpes,allreduce,1,5000.0,30.9665,44.0,148,57.8125,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+31,rpes,allreduce,1,5000.0,200.4825,329.0,170,66.4062,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+32,rpes,allreduce,1,5000.0,41.7484,51.0,229,89.4531,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+33,rpes,allreduce,1,5000.0,38.3452,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+34,rpes,allreduce,1,5000.0,38.7006,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+35,rpes,allreduce,1,5000.0,38.7126,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+36,rpes,allreduce,1,5000.0,38.7545,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+37,rpes,allreduce,1,5000.0,35.9095,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+38,rpes,allreduce,1,5000.0,31.048,44.0,160,62.5,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+39,rpes,allreduce,1,5000.0,198.5495,315.0,164,64.0625,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+40,rpes,allreduce,1,5000.0,41.7871,52.0,226,88.2812,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+41,rpes,allreduce,1,5000.0,38.3393,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+42,rpes,allreduce,1,5000.0,38.4096,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+43,rpes,allreduce,1,5000.0,38.6265,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+44,rpes,allreduce,1,5000.0,38.7904,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+45,rpes,allreduce,1,5000.0,35.7254,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+46,rpes,allreduce,1,5000.0,30.9815,44.0,150,58.5938,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+47,rpes,allreduce,1,5000.0,198.7143,307.0,166,64.8438,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+48,rpes,allreduce,1,5000.0,41.3097,52.0,219,85.5469,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+49,rpes,allreduce,1,5000.0,38.6529,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+50,rpes,allreduce,1,5000.0,38.6747,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+51,rpes,allreduce,1,5000.0,38.8084,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+52,rpes,allreduce,1,5000.0,38.8631,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+53,rpes,allreduce,1,5000.0,36.1734,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+54,rpes,allreduce,1,5000.0,31.0112,44.0,147,57.4219,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+55,rpes,allreduce,1,5000.0,198.9091,327.0,166,64.8438,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+56,rpes,allreduce,1,5000.0,41.359,52.0,225,87.8906,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+57,rpes,allreduce,1,5000.0,38.6882,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+58,rpes,allreduce,1,5000.0,38.6386,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+59,rpes,allreduce,1,5000.0,38.6886,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+60,rpes,allreduce,1,5000.0,38.6331,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+61,rpes,allreduce,1,5000.0,35.9435,53.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+62,rpes,allreduce,1,5000.0,30.9485,44.0,159,62.1094,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+63,rpes,allreduce,1,5000.0,196.6667,324.0,167,65.2344,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+64,rpes,allreduce,1,5000.0,41.3396,52.0,231,90.2344,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+65,rpes,allreduce,1,5000.0,38.4647,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+66,rpes,allreduce,1,5000.0,38.7917,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+67,rpes,allreduce,1,5000.0,38.5697,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+68,rpes,allreduce,1,5000.0,38.7235,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+69,rpes,allreduce,1,5000.0,35.9518,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+70,rpes,allreduce,1,5000.0,31.114,44.0,150,58.5938,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+71,rpes,allreduce,1,5000.0,201.5089,333.0,170,66.4062,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+72,rpes,allreduce,1,5000.0,41.5192,52.0,219,85.5469,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+73,rpes,allreduce,1,5000.0,38.3274,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+74,rpes,allreduce,1,5000.0,38.5939,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+75,rpes,allreduce,1,5000.0,38.5655,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+76,rpes,allreduce,1,5000.0,38.7605,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+77,rpes,allreduce,1,5000.0,36.1893,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+78,rpes,allreduce,1,5000.0,31.0623,44.0,152,59.375,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+79,rpes,allreduce,1,5000.0,193.3208,304.0,173,67.5781,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+80,rpes,allreduce,1,5000.0,41.443,52.0,220,85.9375,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+81,rpes,allreduce,1,5000.0,38.4765,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+82,rpes,allreduce,1,5000.0,38.6587,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+83,rpes,allreduce,1,5000.0,38.5697,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+84,rpes,allreduce,1,5000.0,38.6331,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+85,rpes,allreduce,1,5000.0,35.6707,53.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+86,rpes,allreduce,1,5000.0,31.0331,44.0,153,59.7656,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+87,rpes,allreduce,1,5000.0,198.0459,322.0,169,66.0156,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+88,rpes,allreduce,1,5000.0,41.9937,52.0,221,86.3281,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+89,rpes,allreduce,1,5000.0,38.2994,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+90,rpes,allreduce,1,5000.0,38.8133,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+91,rpes,allreduce,1,5000.0,38.4695,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+92,rpes,allreduce,1,5000.0,38.7427,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+93,rpes,allreduce,1,5000.0,35.8163,53.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+94,rpes,allreduce,1,5000.0,31.1556,44.0,152,59.375,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+95,rpes,allreduce,1,5000.0,198.2321,326.0,174,67.9688,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+96,rpes,allreduce,1,5000.0,41.443,52.0,221,86.3281,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+97,rpes,allreduce,1,5000.0,38.7059,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+98,rpes,allreduce,1,5000.0,38.7744,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+99,rpes,allreduce,1,5000.0,38.7006,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+100,rpes,allreduce,1,5000.0,39.0355,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+101,rpes,allreduce,1,5000.0,35.8802,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+102,rpes,allreduce,1,5000.0,30.9741,44.0,154,60.1562,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+103,rpes,allreduce,1,5000.0,197.4955,299.0,173,67.5781,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+104,rpes,allreduce,1,5000.0,41.4528,52.0,228,89.0625,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+105,rpes,allreduce,1,5000.0,38.6331,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+106,rpes,allreduce,1,5000.0,38.6446,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+107,rpes,allreduce,1,5000.0,38.6024,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+108,rpes,allreduce,1,5000.0,38.6325,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+109,rpes,allreduce,1,5000.0,35.6895,53.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+110,rpes,allreduce,1,5000.0,31.0293,44.0,158,61.7188,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+111,rpes,allreduce,1,5000.0,197.5545,321.0,170,66.4062,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+112,rpes,allreduce,1,5000.0,41.4904,51.0,225,87.8906,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+113,rpes,allreduce,1,5000.0,38.568,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+114,rpes,allreduce,1,5000.0,38.8155,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+115,rpes,allreduce,1,5000.0,38.9102,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+116,rpes,allreduce,1,5000.0,38.7545,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+117,rpes,allreduce,1,5000.0,36.0244,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+118,rpes,allreduce,1,5000.0,31.0674,44.0,145,56.6406,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+119,rpes,allreduce,1,5000.0,196.8165,318.0,162,63.2812,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+120,rpes,allreduce,1,5000.0,41.891,52.0,223,87.1094,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+121,rpes,allreduce,1,5000.0,38.3571,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+122,rpes,allreduce,1,5000.0,38.7262,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+123,rpes,allreduce,1,5000.0,38.7024,52.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+124,rpes,allreduce,1,5000.0,38.7976,51.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+125,rpes,allreduce,1,5000.0,35.6154,54.0,256,100.0,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+126,rpes,allreduce,1,5000.0,31.0295,44.0,150,58.5938,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
+127,rpes,allreduce,1,5000.0,198.7193,310.0,172,67.1875,Asymmetric (Spine-0 Degraded),UET + RPES (Proposed)
